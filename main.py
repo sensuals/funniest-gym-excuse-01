@@ -6,7 +6,7 @@ Stdlib only, no network, deterministic: the line is a literal.
 
 import os
 
-LINE = "Can't go today, my gym bag filed for separation after six weeks as a laundry basket."
+LINE = "Can't go today, forgot my towel and spent twenty minutes turning under the hand dryer like a kebab, so cardio's done."
 
 
 def main() -> None:
